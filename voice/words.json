@@ -1,0 +1,1102 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.085
+ },
+ {
+  "word": "dam",
+  "start": 0.125,
+  "end": 0.295
+ },
+ {
+  "word": "made",
+  "start": 0.335,
+  "end": 0.547
+ },
+ {
+  "word": "of",
+  "start": 0.587,
+  "end": 0.715
+ },
+ {
+  "word": "coal",
+  "start": 0.755,
+  "end": 0.967
+ },
+ {
+  "word": "waste",
+  "start": 1.007,
+  "end": 1.262
+ },
+ {
+  "word": "held",
+  "start": 1.302,
+  "end": 1.515
+ },
+ {
+  "word": "a",
+  "start": 1.555,
+  "end": 1.64
+ },
+ {
+  "word": "black",
+  "start": 1.68,
+  "end": 1.935
+ },
+ {
+  "word": "lake",
+  "start": 1.975,
+  "end": 2.187
+ },
+ {
+  "word": "over",
+  "start": 2.227,
+  "end": 2.44
+ },
+ {
+  "word": "sixteen",
+  "start": 2.48,
+  "end": 2.82
+ },
+ {
+  "word": "towns.",
+  "start": 2.86,
+  "end": 3.157
+ },
+ {
+  "word": "On",
+  "start": 3.157,
+  "end": 3.274
+ },
+ {
+  "word": "February",
+  "start": 3.314,
+  "end": 3.664
+ },
+ {
+  "word": "twenty-sixth,",
+  "start": 3.704,
+  "end": 4.249
+ },
+ {
+  "word": "nineteen",
+  "start": 4.289,
+  "end": 4.639
+ },
+ {
+  "word": "seventy-two,",
+  "start": 4.679,
+  "end": 5.185
+ },
+ {
+  "word": "rain",
+  "start": 5.225,
+  "end": 5.42
+ },
+ {
+  "word": "fell",
+  "start": 5.46,
+  "end": 5.654
+ },
+ {
+  "word": "on",
+  "start": 5.694,
+  "end": 5.811
+ },
+ {
+  "word": "Buffalo",
+  "start": 5.851,
+  "end": 6.162
+ },
+ {
+  "word": "Creek,",
+  "start": 6.202,
+  "end": 6.475
+ },
+ {
+  "word": "West",
+  "start": 6.515,
+  "end": 6.709
+ },
+ {
+  "word": "Virginia.",
+  "start": 6.749,
+  "end": 7.138
+ },
+ {
+  "word": "Below,",
+  "start": 7.138,
+  "end": 7.431
+ },
+ {
+  "word": "five",
+  "start": 7.471,
+  "end": 7.679
+ },
+ {
+  "word": "thousand",
+  "start": 7.719,
+  "end": 8.095
+ },
+ {
+  "word": "people",
+  "start": 8.135,
+  "end": 8.428
+ },
+ {
+  "word": "lived",
+  "start": 8.468,
+  "end": 8.718
+ },
+ {
+  "word": "in",
+  "start": 8.758,
+  "end": 8.884
+ },
+ {
+  "word": "a",
+  "start": 8.924,
+  "end": 9.007
+ },
+ {
+  "word": "narrow",
+  "start": 9.047,
+  "end": 9.34
+ },
+ {
+  "word": "mining",
+  "start": 9.38,
+  "end": 9.672
+ },
+ {
+  "word": "hollow.",
+  "start": 9.712,
+  "end": 10.046
+ },
+ {
+  "word": "Above",
+  "start": 10.046,
+  "end": 10.281
+ },
+ {
+  "word": "them,",
+  "start": 10.321,
+  "end": 10.556
+ },
+ {
+  "word": "Pittston",
+  "start": 10.596,
+  "end": 10.948
+ },
+ {
+  "word": "had",
+  "start": 10.988,
+  "end": 11.145
+ },
+ {
+  "word": "built",
+  "start": 11.185,
+  "end": 11.42
+ },
+ {
+  "word": "three",
+  "start": 11.46,
+  "end": 11.694
+ },
+ {
+  "word": "dams",
+  "start": 11.734,
+  "end": 11.93
+ },
+ {
+  "word": "from",
+  "start": 11.97,
+  "end": 12.166
+ },
+ {
+  "word": "coal",
+  "start": 12.206,
+  "end": 12.402
+ },
+ {
+  "word": "refuse.",
+  "start": 12.442,
+  "end": 12.755
+ },
+ {
+  "word": "Each",
+  "start": 12.755,
+  "end": 12.938
+ },
+ {
+  "word": "stood",
+  "start": 12.978,
+  "end": 13.199
+ },
+ {
+  "word": "on",
+  "start": 13.239,
+  "end": 13.349
+ },
+ {
+  "word": "wet",
+  "start": 13.389,
+  "end": 13.536
+ },
+ {
+  "word": "slurry",
+  "start": 13.576,
+  "end": 13.834
+ },
+ {
+  "word": "behind",
+  "start": 13.874,
+  "end": 14.131
+ },
+ {
+  "word": "the",
+  "start": 14.171,
+  "end": 14.318
+ },
+ {
+  "word": "one",
+  "start": 14.358,
+  "end": 14.505
+ },
+ {
+  "word": "before.",
+  "start": 14.545,
+  "end": 14.839
+ },
+ {
+  "word": "Not",
+  "start": 14.839,
+  "end": 15.007
+ },
+ {
+  "word": "bedrock,",
+  "start": 15.047,
+  "end": 15.425
+ },
+ {
+  "word": "not",
+  "start": 15.465,
+  "end": 15.633
+ },
+ {
+  "word": "properly",
+  "start": 15.673,
+  "end": 16.051
+ },
+ {
+  "word": "engineered,",
+  "start": 16.091,
+  "end": 16.595
+ },
+ {
+  "word": "just",
+  "start": 16.635,
+  "end": 16.845
+ },
+ {
+  "word": "loose",
+  "start": 16.885,
+  "end": 17.137
+ },
+ {
+  "word": "waste",
+  "start": 17.177,
+  "end": 17.428
+ },
+ {
+  "word": "dumped",
+  "start": 17.468,
+  "end": 17.762
+ },
+ {
+  "word": "into",
+  "start": 17.802,
+  "end": 18.012
+ },
+ {
+  "word": "place.",
+  "start": 18.052,
+  "end": 18.346
+ },
+ {
+  "word": "For",
+  "start": 18.346,
+  "end": 18.516
+ },
+ {
+  "word": "two",
+  "start": 18.556,
+  "end": 18.726
+ },
+ {
+  "word": "days,",
+  "start": 18.766,
+  "end": 19.02
+ },
+ {
+  "word": "rain",
+  "start": 19.06,
+  "end": 19.272
+ },
+ {
+  "word": "raised",
+  "start": 19.312,
+  "end": 19.609
+ },
+ {
+  "word": "the",
+  "start": 19.649,
+  "end": 19.819
+ },
+ {
+  "word": "pond",
+  "start": 19.859,
+  "end": 20.071
+ },
+ {
+  "word": "behind",
+  "start": 20.111,
+  "end": 20.408
+ },
+ {
+  "word": "Dam",
+  "start": 20.448,
+  "end": 20.618
+ },
+ {
+  "word": "Three.",
+  "start": 20.658,
+  "end": 20.955
+ },
+ {
+  "word": "Cracks",
+  "start": 20.955,
+  "end": 21.324
+ },
+ {
+  "word": "appeared.",
+  "start": 21.364,
+  "end": 21.892
+ },
+ {
+  "word": "Water",
+  "start": 21.892,
+  "end": 22.114
+ },
+ {
+  "word": "climbed",
+  "start": 22.154,
+  "end": 22.451
+ },
+ {
+  "word": "within",
+  "start": 22.491,
+  "end": 22.75
+ },
+ {
+  "word": "three",
+  "start": 22.79,
+  "end": 23.012
+ },
+ {
+  "word": "feet",
+  "start": 23.052,
+  "end": 23.237
+ },
+ {
+  "word": "of",
+  "start": 23.277,
+  "end": 23.389
+ },
+ {
+  "word": "the",
+  "start": 23.429,
+  "end": 23.577
+ },
+ {
+  "word": "top.",
+  "start": 23.617,
+  "end": 23.802
+ },
+ {
+  "word": "At",
+  "start": 23.802,
+  "end": 23.918
+ },
+ {
+  "word": "eight",
+  "start": 23.958,
+  "end": 24.189
+ },
+ {
+  "word": "that",
+  "start": 24.229,
+  "end": 24.422
+ },
+ {
+  "word": "morning,",
+  "start": 24.462,
+  "end": 24.81
+ },
+ {
+  "word": "the",
+  "start": 24.85,
+  "end": 25.004
+ },
+ {
+  "word": "saturated",
+  "start": 25.044,
+  "end": 25.43
+ },
+ {
+  "word": "foundation",
+  "start": 25.47,
+  "end": 25.895
+ },
+ {
+  "word": "gave",
+  "start": 25.935,
+  "end": 26.128
+ },
+ {
+  "word": "way.",
+  "start": 26.168,
+  "end": 26.361
+ },
+ {
+  "word": "Dam",
+  "start": 26.361,
+  "end": 26.586
+ },
+ {
+  "word": "Three",
+  "start": 26.626,
+  "end": 26.965
+ },
+ {
+  "word": "fell",
+  "start": 27.005,
+  "end": 27.287
+ },
+ {
+  "word": "into",
+  "start": 27.327,
+  "end": 27.609
+ },
+ {
+  "word": "Dam",
+  "start": 27.649,
+  "end": 27.874
+ },
+ {
+  "word": "Two.",
+  "start": 27.914,
+  "end": 28.196
+ },
+ {
+  "word": "Dam",
+  "start": 28.196,
+  "end": 28.462
+ },
+ {
+  "word": "Two",
+  "start": 28.502,
+  "end": 28.767
+ },
+ {
+  "word": "overwhelmed",
+  "start": 28.807,
+  "end": 29.603
+ },
+ {
+  "word": "Dam",
+  "start": 29.643,
+  "end": 29.909
+ },
+ {
+  "word": "One.",
+  "start": 29.949,
+  "end": 30.281
+ },
+ {
+  "word": "About",
+  "start": 30.281,
+  "end": 30.509
+ },
+ {
+  "word": "one",
+  "start": 30.549,
+  "end": 30.701
+ },
+ {
+  "word": "hundred",
+  "start": 30.741,
+  "end": 31.045
+ },
+ {
+  "word": "thirty-two",
+  "start": 31.085,
+  "end": 31.503
+ },
+ {
+  "word": "million",
+  "start": 31.543,
+  "end": 31.847
+ },
+ {
+  "word": "gallons",
+  "start": 31.887,
+  "end": 32.191
+ },
+ {
+  "word": "rushed",
+  "start": 32.231,
+  "end": 32.497
+ },
+ {
+  "word": "down",
+  "start": 32.537,
+  "end": 32.727
+ },
+ {
+  "word": "the",
+  "start": 32.767,
+  "end": 32.92
+ },
+ {
+  "word": "valley.",
+  "start": 32.96,
+  "end": 33.264
+ },
+ {
+  "word": "Saunders",
+  "start": 33.264,
+  "end": 33.609
+ },
+ {
+  "word": "was",
+  "start": 33.649,
+  "end": 33.803
+ },
+ {
+  "word": "hit",
+  "start": 33.843,
+  "end": 33.997
+ },
+ {
+  "word": "first,",
+  "start": 34.037,
+  "end": 34.305
+ },
+ {
+  "word": "then",
+  "start": 34.345,
+  "end": 34.537
+ },
+ {
+  "word": "town",
+  "start": 34.577,
+  "end": 34.77
+ },
+ {
+  "word": "after",
+  "start": 34.81,
+  "end": 35.04
+ },
+ {
+  "word": "town",
+  "start": 35.08,
+  "end": 35.272
+ },
+ {
+  "word": "for",
+  "start": 35.312,
+  "end": 35.466
+ },
+ {
+  "word": "fifteen",
+  "start": 35.506,
+  "end": 35.813
+ },
+ {
+  "word": "miles.",
+  "start": 35.853,
+  "end": 36.122
+ },
+ {
+  "word": "The",
+  "start": 36.122,
+  "end": 36.299
+ },
+ {
+  "word": "black",
+  "start": 36.339,
+  "end": 36.606
+ },
+ {
+  "word": "wave",
+  "start": 36.646,
+  "end": 36.868
+ },
+ {
+  "word": "tore",
+  "start": 36.908,
+  "end": 37.13
+ },
+ {
+  "word": "through",
+  "start": 37.17,
+  "end": 37.525
+ },
+ {
+  "word": "homes,",
+  "start": 37.565,
+  "end": 37.876
+ },
+ {
+  "word": "bridges,",
+  "start": 37.916,
+  "end": 38.316
+ },
+ {
+  "word": "cars,",
+  "start": 38.356,
+  "end": 38.622
+ },
+ {
+  "word": "and",
+  "start": 38.662,
+  "end": 38.84
+ },
+ {
+  "word": "streets.",
+  "start": 38.88,
+  "end": 39.279
+ },
+ {
+  "word": "One",
+  "start": 39.279,
+  "end": 39.439
+ },
+ {
+  "word": "hundred",
+  "start": 39.479,
+  "end": 39.798
+ },
+ {
+  "word": "twenty-five",
+  "start": 39.838,
+  "end": 40.316
+ },
+ {
+  "word": "people",
+  "start": 40.356,
+  "end": 40.636
+ },
+ {
+  "word": "died.",
+  "start": 40.676,
+  "end": 40.915
+ },
+ {
+  "word": "Four",
+  "start": 40.915,
+  "end": 41.142
+ },
+ {
+  "word": "thousand",
+  "start": 41.182,
+  "end": 41.59
+ },
+ {
+  "word": "lost",
+  "start": 41.63,
+  "end": 41.856
+ },
+ {
+  "word": "their",
+  "start": 41.896,
+  "end": 42.168
+ },
+ {
+  "word": "homes.",
+  "start": 42.208,
+  "end": 42.526
+ },
+ {
+  "word": "The",
+  "start": 42.526,
+  "end": 42.721
+ },
+ {
+  "word": "company",
+  "start": 42.761,
+  "end": 43.151
+ },
+ {
+  "word": "called",
+  "start": 43.191,
+  "end": 43.532
+ },
+ {
+  "word": "it",
+  "start": 43.572,
+  "end": 43.719
+ },
+ {
+  "word": "an",
+  "start": 43.759,
+  "end": 43.905
+ },
+ {
+  "word": "act",
+  "start": 43.945,
+  "end": 44.14
+ },
+ {
+  "word": "of",
+  "start": 44.18,
+  "end": 44.327
+ },
+ {
+  "word": "God.",
+  "start": 44.367,
+  "end": 44.61
+ },
+ {
+  "word": "Investigators",
+  "start": 44.61,
+  "end": 45.211
+ },
+ {
+  "word": "found",
+  "start": 45.251,
+  "end": 45.509
+ },
+ {
+  "word": "no",
+  "start": 45.549,
+  "end": 45.678
+ },
+ {
+  "word": "act",
+  "start": 45.718,
+  "end": 45.889
+ },
+ {
+  "word": "of",
+  "start": 45.929,
+  "end": 46.058
+ },
+ {
+  "word": "God,",
+  "start": 46.098,
+  "end": 46.313
+ },
+ {
+  "word": "only",
+  "start": 46.353,
+  "end": 46.567
+ },
+ {
+  "word": "ignored",
+  "start": 46.607,
+  "end": 46.951
+ },
+ {
+  "word": "warnings",
+  "start": 46.991,
+  "end": 47.377
+ },
+ {
+  "word": "and",
+  "start": 47.417,
+  "end": 47.589
+ },
+ {
+  "word": "broken",
+  "start": 47.629,
+  "end": 47.929
+ },
+ {
+  "word": "standards.",
+  "start": 47.969,
+  "end": 48.441
+ },
+ {
+  "word": "It",
+  "start": 48.441,
+  "end": 48.572
+ },
+ {
+  "word": "was",
+  "start": 48.612,
+  "end": 48.787
+ },
+ {
+  "word": "like",
+  "start": 48.827,
+  "end": 49.045
+ },
+ {
+  "word": "a",
+  "start": 49.085,
+  "end": 49.172
+ },
+ {
+  "word": "sand",
+  "start": 49.212,
+  "end": 49.43
+ },
+ {
+  "word": "wall",
+  "start": 49.47,
+  "end": 49.688
+ },
+ {
+  "word": "on",
+  "start": 49.728,
+  "end": 49.858
+ },
+ {
+  "word": "jelly,",
+  "start": 49.898,
+  "end": 50.203
+ },
+ {
+  "word": "a",
+  "start": 50.243,
+  "end": 50.331
+ },
+ {
+  "word": "bathtub",
+  "start": 50.371,
+  "end": 50.719
+ },
+ {
+  "word": "filled",
+  "start": 50.759,
+  "end": 51.064
+ },
+ {
+  "word": "behind",
+  "start": 51.104,
+  "end": 51.41
+ },
+ {
+  "word": "it.",
+  "start": 51.45,
+  "end": 51.624
+ },
+ {
+  "word": "Afterward,",
+  "start": 51.624,
+  "end": 52.075
+ },
+ {
+  "word": "America",
+  "start": 52.115,
+  "end": 52.443
+ },
+ {
+  "word": "inspected",
+  "start": 52.483,
+  "end": 52.892
+ },
+ {
+  "word": "dams,",
+  "start": 52.932,
+  "end": 53.178
+ },
+ {
+  "word": "demanding",
+  "start": 53.218,
+  "end": 53.628
+ },
+ {
+  "word": "real",
+  "start": 53.668,
+  "end": 53.873
+ },
+ {
+  "word": "engineering",
+  "start": 53.913,
+  "end": 54.405
+ },
+ {
+  "word": "for",
+  "start": 54.445,
+  "end": 54.609
+ },
+ {
+  "word": "coal",
+  "start": 54.649,
+  "end": 54.854
+ },
+ {
+  "word": "waste.",
+  "start": 54.894,
+  "end": 55.181
+ },
+ {
+  "word": "Since",
+  "start": 55.181,
+  "end": 55.406
+ },
+ {
+  "word": "stronger",
+  "start": 55.446,
+  "end": 55.784
+ },
+ {
+  "word": "rules",
+  "start": 55.824,
+  "end": 56.049
+ },
+ {
+  "word": "in",
+  "start": 56.089,
+  "end": 56.202
+ },
+ {
+  "word": "nineteen",
+  "start": 56.242,
+  "end": 56.58
+ },
+ {
+  "word": "seventy-five,",
+  "start": 56.62,
+  "end": 57.146
+ },
+ {
+  "word": "no",
+  "start": 57.186,
+  "end": 57.299
+ },
+ {
+  "word": "such",
+  "start": 57.339,
+  "end": 57.526
+ },
+ {
+  "word": "dam",
+  "start": 57.566,
+  "end": 57.717
+ },
+ {
+  "word": "has",
+  "start": 57.757,
+  "end": 57.907
+ },
+ {
+  "word": "failed",
+  "start": 57.947,
+  "end": 58.21
+ },
+ {
+  "word": "again.",
+  "start": 58.25,
+  "end": 58.513
+ },
+ {
+  "word": "In",
+  "start": 58.513,
+  "end": 58.648
+ },
+ {
+  "word": "Kistler,",
+  "start": 58.688,
+  "end": 59.093
+ },
+ {
+  "word": "a",
+  "start": 59.133,
+  "end": 59.223
+ },
+ {
+  "word": "memorial",
+  "start": 59.263,
+  "end": 59.669
+ },
+ {
+  "word": "names",
+  "start": 59.709,
+  "end": 59.979
+ },
+ {
+  "word": "the",
+  "start": 60.019,
+  "end": 60.199
+ },
+ {
+  "word": "one",
+  "start": 60.239,
+  "end": 60.42
+ },
+ {
+  "word": "hundred",
+  "start": 60.46,
+  "end": 60.82
+ },
+ {
+  "word": "twenty-five.",
+  "start": 60.86,
+  "end": 61.446
+ },
+ {
+  "word": "The",
+  "start": 61.446,
+  "end": 61.728
+ },
+ {
+  "word": "rain",
+  "start": 61.768,
+  "end": 62.121
+ },
+ {
+  "word": "was",
+  "start": 62.161,
+  "end": 62.443
+ },
+ {
+  "word": "real.",
+  "start": 62.483,
+  "end": 62.907
+ },
+ {
+  "word": "This",
+  "start": 62.907,
+  "end": 63.151
+ },
+ {
+  "word": "disaster",
+  "start": 63.191,
+  "end": 63.631
+ },
+ {
+  "word": "was",
+  "start": 63.671,
+  "end": 63.866
+ },
+ {
+  "word": "built",
+  "start": 63.906,
+  "end": 64.199
+ },
+ {
+  "word": "by",
+  "start": 64.239,
+  "end": 64.386
+ },
+ {
+  "word": "people.",
+  "start": 64.426,
+  "end": 64.817
+ }
+]

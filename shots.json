@@ -1,0 +1,86 @@
+{
+ "duration_s": 64.817,
+ "flash": [
+  95,
+  99
+ ],
+ "fps": 30,
+ "note": "1 hook black lake over sixteen towns, 2 rain Feb 1972 + mining hollow, 3 three refuse dams on slurry, 4 loose waste dumped, not bedrock, 5 cracks, water climbs, foundation gives, 6 domino Dam3-2-1 fall, 7 132M gallons, Saunders town after town, 8 black wave homes/bridges/cars (no people), 9 125 died plainly, quiet hillside, act of God claim, 10 investigators map board, 11 sand wall on jelly bathtub analogy, 12 inspections, engineered concrete dam, 13 stronger rules 1975 safe dam golden, 14 Kistler memorial names golden, 15 rain real, built by people callback golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 95
+  },
+  {
+   "id": 2,
+   "a": 95,
+   "b": 301
+  },
+  {
+   "id": 3,
+   "a": 301,
+   "b": 445
+  },
+  {
+   "id": 4,
+   "a": 445,
+   "b": 629
+  },
+  {
+   "id": 5,
+   "a": 629,
+   "b": 791
+  },
+  {
+   "id": 6,
+   "a": 791,
+   "b": 908
+  },
+  {
+   "id": 7,
+   "a": 908,
+   "b": 1084
+  },
+  {
+   "id": 8,
+   "a": 1084,
+   "b": 1178
+  },
+  {
+   "id": 9,
+   "a": 1178,
+   "b": 1338
+  },
+  {
+   "id": 10,
+   "a": 1338,
+   "b": 1453
+  },
+  {
+   "id": 11,
+   "a": 1453,
+   "b": 1549
+  },
+  {
+   "id": 12,
+   "a": 1549,
+   "b": 1655
+  },
+  {
+   "id": 13,
+   "a": 1655,
+   "b": 1755
+  },
+  {
+   "id": 14,
+   "a": 1755,
+   "b": 1843
+  },
+  {
+   "id": 15,
+   "a": 1843,
+   "b": 1945
+  }
+ ]
+}

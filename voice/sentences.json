@@ -1,0 +1,182 @@
+{
+ "full_duration": 64.816792,
+ "sentence_sum_raw": 76.982625,
+ "scale": 0.8419665086764709,
+ "sentences": [
+  {
+   "sentence": "A dam made of coal waste held a black lake over sixteen towns.",
+   "start": 0.0,
+   "end": 3.157,
+   "duration": 3.157,
+   "words": 13
+  },
+  {
+   "sentence": "On February twenty-sixth, nineteen seventy-two, rain fell on Buffalo Creek, West Virginia.",
+   "start": 3.157,
+   "end": 7.138,
+   "duration": 3.981,
+   "words": 12
+  },
+  {
+   "sentence": "Below, five thousand people lived in a narrow mining hollow.",
+   "start": 7.138,
+   "end": 10.046,
+   "duration": 2.908,
+   "words": 10
+  },
+  {
+   "sentence": "Above them, Pittston had built three dams from coal refuse.",
+   "start": 10.046,
+   "end": 12.755,
+   "duration": 2.708,
+   "words": 10
+  },
+  {
+   "sentence": "Each stood on wet slurry behind the one before.",
+   "start": 12.755,
+   "end": 14.839,
+   "duration": 2.085,
+   "words": 9
+  },
+  {
+   "sentence": "Not bedrock, not properly engineered, just loose waste dumped into place.",
+   "start": 14.839,
+   "end": 18.346,
+   "duration": 3.507,
+   "words": 11
+  },
+  {
+   "sentence": "For two days, rain raised the pond behind Dam Three.",
+   "start": 18.346,
+   "end": 20.955,
+   "duration": 2.609,
+   "words": 10
+  },
+  {
+   "sentence": "Cracks appeared.",
+   "start": 20.955,
+   "end": 21.892,
+   "duration": 0.937,
+   "words": 2
+  },
+  {
+   "sentence": "Water climbed within three feet of the top.",
+   "start": 21.892,
+   "end": 23.802,
+   "duration": 1.91,
+   "words": 8
+  },
+  {
+   "sentence": "At eight that morning, the saturated foundation gave way.",
+   "start": 23.802,
+   "end": 26.361,
+   "duration": 2.559,
+   "words": 9
+  },
+  {
+   "sentence": "Dam Three fell into Dam Two.",
+   "start": 26.361,
+   "end": 28.196,
+   "duration": 1.835,
+   "words": 6
+  },
+  {
+   "sentence": "Dam Two overwhelmed Dam One.",
+   "start": 28.196,
+   "end": 30.281,
+   "duration": 2.085,
+   "words": 5
+  },
+  {
+   "sentence": "About one hundred thirty-two million gallons rushed down the valley.",
+   "start": 30.281,
+   "end": 33.264,
+   "duration": 2.983,
+   "words": 10
+  },
+  {
+   "sentence": "Saunders was hit first, then town after town for fifteen miles.",
+   "start": 33.264,
+   "end": 36.122,
+   "duration": 2.858,
+   "words": 11
+  },
+  {
+   "sentence": "The black wave tore through homes, bridges, cars, and streets.",
+   "start": 36.122,
+   "end": 39.279,
+   "duration": 3.157,
+   "words": 10
+  },
+  {
+   "sentence": "One hundred twenty-five people died.",
+   "start": 39.279,
+   "end": 40.915,
+   "duration": 1.636,
+   "words": 5
+  },
+  {
+   "sentence": "Four thousand lost their homes.",
+   "start": 40.915,
+   "end": 42.526,
+   "duration": 1.611,
+   "words": 5
+  },
+  {
+   "sentence": "The company called it an act of God.",
+   "start": 42.526,
+   "end": 44.61,
+   "duration": 2.085,
+   "words": 8
+  },
+  {
+   "sentence": "Investigators found no act of God, only ignored warnings and broken standards.",
+   "start": 44.61,
+   "end": 48.441,
+   "duration": 3.831,
+   "words": 12
+  },
+  {
+   "sentence": "It was like a sand wall on jelly, a bathtub filled behind it.",
+   "start": 48.441,
+   "end": 51.624,
+   "duration": 3.182,
+   "words": 13
+  },
+  {
+   "sentence": "Afterward, America inspected dams, demanding real engineering for coal waste.",
+   "start": 51.624,
+   "end": 55.181,
+   "duration": 3.557,
+   "words": 10
+  },
+  {
+   "sentence": "Since stronger rules in nineteen seventy-five, no such dam has failed again.",
+   "start": 55.181,
+   "end": 58.513,
+   "duration": 3.332,
+   "words": 12
+  },
+  {
+   "sentence": "In Kistler, a memorial names the one hundred twenty-five.",
+   "start": 58.513,
+   "end": 61.446,
+   "duration": 2.933,
+   "words": 9
+  },
+  {
+   "sentence": "The rain was real.",
+   "start": 61.446,
+   "end": 62.907,
+   "duration": 1.461,
+   "words": 4
+  },
+  {
+   "sentence": "This disaster was built by people.",
+   "start": 62.907,
+   "end": 64.817,
+   "duration": 1.91,
+   "words": 6
+  }
+ ]
+}

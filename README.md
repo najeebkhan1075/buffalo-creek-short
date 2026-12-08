@@ -1,0 +1,4 @@
+# Buffalo Creek Flood short
+Queue 4 #11 cartoon 3D short: Buffalo Creek Flood (1972) — three coal-refuse dams built on wet slurry above sixteen West Virginia mining towns, rain raised Dam Three's pond, cracks, foundation gave way at 8 a.m. on 26 Feb 1972, domino failure, ~132 million gallons, 125 died (never shown), "act of God" rejected by investigators, sand-wall-on-jelly analogy, dam inspections/engineering rules, Kistler memorial. Respectful.
+Composition BuffaloCreekShort, 1945 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/buffalo-creek-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/buffalo-creek-short (no workflow files in repo push).
